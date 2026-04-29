@@ -4,23 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
+    <style>@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');</style>
     <title>Landing Page</title>
 </head>
 
 <body>
-    <div class="header">
-        <img src="https://images.pexels.com/photos/36800388/pexels-photo-36800388.jpeg">
-        <a class ="header-link" href="">header link one</a>
-        <a class ="header-link" href="">header link two</a>
-        <a class ="header-link" href="">header link three</a>
-    </div>    
+    <div class="hero">
+        <div class="header">
+            <p><b>Header logo</b></p>
+            <div class="links">
+                <a class ="header-link" href="">header link one</a>
+                <a class ="header-link" href="">header link two</a>
+                <a class ="header-link" href="">header link three</a>
+            </div>
+        </div>    
 
-    <div class="splash">
-        <h1>This website is awesome</h1>
-        <p>This is some example text! It should be at least a paragraph long! I'm not sure how much example text I need to
-            take up enough space! </p>
-        <button>Sign up!</button>
-        <img src="https://images.pexels.com/photos/36800388/pexels-photo-36800388.jpeg">
+        <div class="splash">
+            <div class="left">
+                <h1>This website is awesome</h1>
+                <p>This is some example text! It should be at least a paragraph long! I'm not sure how much example text I need to
+                    take up enough space! </p>
+                <button id="sign-up-button">Sign up!</button>
+            </div>
+            <img src="https://images.pexels.com/photos/36800388/pexels-photo-36800388.jpeg">
+        </div>
     </div>
 
     <div class="cards">
@@ -32,13 +39,17 @@
     </div>
 
     <div class="quote">
-        <p class="quotation">This is a lengthy quote!</p>
-        <p class="attribution"> - Quote attribution</p>
+        <p class="quotation">
+            <em>Oh, it's focused. Look, I have trouble even mentioning, even saying to myself in my own head the number of years. I no more think of myself as being as old as I am than fly. I mean, it's just not... I haven't observed anything in terms of... There's not things I don't do now that I did before, whether it's physical or mental or anything else. </em>
+        </p>
+        <p class="attribution"><b> - Joseph R. Biden</b></p>
     </div>
 
     <div class="call-to-action">
-        <h3>Call to action! It's time!</h3>
-        <p>Click the button to sign up!!</p>
+        <div class="call-to-action-text">
+            <h3>Call to action! It's time!</h3>
+            <p>Click the button to sign up!!</p>
+        </div>
         <button>Sign up now!</button>
     </div>
 
